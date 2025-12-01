@@ -1,0 +1,21 @@
+{
+  "name": "蓝牙串口示波器 Pro",
+  "short_name": "示波器Pro",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f1f5f9",
+  "theme_color": "#2563eb",
+  "description": "基于 Web Bluetooth 的高性能串口示波器",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
